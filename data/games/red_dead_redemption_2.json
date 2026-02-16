@@ -1,0 +1,9 @@
+{
+  "title": "Red Dead Redemption 2",
+  "description": "Western-themed action-adventure game and prequel to Red Dead Redemption.",
+  "genres": ["Action-adventure", "Open world"],
+  "developer": ["Rockstar Studios"],
+  "publisher": ["Rockstar Games"],
+  "release_date": "2018-10-26",
+  "platforms": ["PlayStation 4", "Xbox One", "PC"]
+}

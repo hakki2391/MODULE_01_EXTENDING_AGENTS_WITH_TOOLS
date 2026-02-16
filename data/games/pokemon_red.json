@@ -1,0 +1,9 @@
+{
+  "title": "Pokémon Red",
+  "description": "Role-playing video game that started the Pokémon series in Japan (paired with Pokémon Green/Blue depending on region).",
+  "genres": ["Role-playing"],
+  "developer": ["Game Freak"],
+  "publisher": ["Nintendo"],
+  "release_date": "1996-02-27",
+  "platforms": ["Game Boy"]
+}

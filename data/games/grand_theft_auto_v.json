@@ -1,0 +1,9 @@
+{
+  "title": "Grand Theft Auto V",
+  "description": "Open world action-adventure game set in the fictional state of San Andreas.",
+  "genres": ["Action-adventure", "Open world"],
+  "developer": ["Rockstar North"],
+  "publisher": ["Rockstar Games"],
+  "release_date": "2013-09-17",
+  "platforms": ["PlayStation 3", "Xbox 360", "PlayStation 4", "Xbox One", "PC", "PlayStation 5", "Xbox Series X|S"]
+}

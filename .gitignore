@@ -1,0 +1,21 @@
+# Secrets
+.env
+
+# Local persistent stores / results
+.udaplay_memory/
+.udaplay_chroma/
+.udaplay_chroma_test/
+
+# Local duplicate folder (contains environment artifacts)
+UdaPlay/
+
+# Never commit nested git directories
+**/.git/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/

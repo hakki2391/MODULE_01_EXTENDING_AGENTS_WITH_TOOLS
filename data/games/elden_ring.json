@@ -1,0 +1,9 @@
+{
+  "title": "Elden Ring",
+  "description": "Action role-playing game developed by FromSoftware.",
+  "genres": ["Action RPG"],
+  "developer": ["FromSoftware"],
+  "publisher": ["Bandai Namco Entertainment"],
+  "release_date": "2022-02-25",
+  "platforms": ["PC", "PlayStation 4", "PlayStation 5", "Xbox One", "Xbox Series X|S"]
+}
