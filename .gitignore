@@ -1,5 +1,6 @@
 # Secrets
 .env
+.env.example
 
 # Local persistent stores / results
 .udaplay_memory/
